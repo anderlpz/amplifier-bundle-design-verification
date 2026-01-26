@@ -1,0 +1,18 @@
+---
+bundle:
+  name: design-verification-behavior
+  version: 1.0.0
+  description: Visual verification tools behavior
+
+tools:
+  - module: tool-design-verification
+    source: git+https://github.com/anderlpz/amplifier-bundle-design-verification@main#subdirectory=modules/tool-design-verification
+
+agents:
+  design-validator:
+    path: design-verification:agents/design-validator.md
+
+context:
+  include:
+    - design-verification:context/validation-workflow.md
+---

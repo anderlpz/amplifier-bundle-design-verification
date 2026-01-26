@@ -6,26 +6,7 @@ bundle:
 
 includes:
   - bundle: git+https://github.com/microsoft/amplifier-foundation@main
-
-tools:
-  - name: visual-verify
-    module: design_verification.tools.verification
-    function: visual_verify
-    description: Capture screenshots and compare against baseline to verify visual changes
-
-  - name: layout-context
-    module: design_verification.tools.verification
-    function: layout_context
-    description: Extract computed layout information invisible when reading CSS alone
-
-  - name: design-validate
-    module: design_verification.tools.verification
-    function: design_validate
-    description: Systematically validate design against specification criteria with evidence
-
-agents:
-  design-validator:
-    path: design-verification:agents/design-validator.md
+  - bundle: design-verification:behaviors/design-verification
 ---
 
 # Design Verification
@@ -125,7 +106,7 @@ playwright install chromium
 ### Direct Tool Usage
 
 ```python
-from design_verification.tools import visual_verify
+from amplifier_module_tool_design_verification import visual_verify
 
 result = await visual_verify(
     url="http://localhost:5173",
