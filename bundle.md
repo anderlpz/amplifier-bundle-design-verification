@@ -9,17 +9,17 @@ includes:
 
 tools:
   - name: visual-verify
-    module: design-verification.tools.verification
+    module: design_verification.tools.verification
     function: visual_verify
     description: Capture screenshots and compare against baseline to verify visual changes
 
   - name: layout-context
-    module: design-verification.tools.verification
+    module: design_verification.tools.verification
     function: layout_context
     description: Extract computed layout information invisible when reading CSS alone
 
   - name: design-validate
-    module: design-verification.tools.verification
+    module: design_verification.tools.verification
     function: design_validate
     description: Systematically validate design against specification criteria with evidence
 
