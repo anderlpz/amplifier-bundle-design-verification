@@ -15,4 +15,3 @@ agents:
 context:
   include:
     - design-verification:context/validation-workflow.md
----
